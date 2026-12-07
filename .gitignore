@@ -1,0 +1,17 @@
+# Unity generated files; source assets, settings and .meta files stay versioned.
+**/[Ll]ibrary/
+**/[Tt]emp/
+**/[Oo]bj/
+**/[Ll]ogs/
+**/[Uu]ser[Ss]ettings/
+**/[Bb]uild/
+**/[Bb]uilds/
+**/.vs/
+**/.idea/
+**/*.csproj
+**/*.sln
+**/*.slnx
+**/*.user
+**/MemoryCaptures/
+**/Recordings/
+Logs/
